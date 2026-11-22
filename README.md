@@ -9,7 +9,7 @@ czyszczenia i porównywania wykresów przed oraz po operacjach.
 | --- | --- |
 | Lab 6 — Pandas, profil i czyszczenie | Ukończony |
 | Lab 7 — Matplotlib, Seaborn i korelacja | Ukończony |
-| Lab 8 — GUI Tkinter/ttk | Do wykonania |
+| Lab 8 — GUI Tkinter/ttk | Ukończony |
 | Lab 9 — integracja GUI, eksport i oddanie | Do wykonania |
 
 ## Wymagania i instalacja
@@ -27,7 +27,28 @@ python -m venv .venv
 
 Na innych systemach interpreter środowiska znajduje się w `.venv/bin/python`.
 
-## Uruchomienie
+## Uruchomienie GUI — lab 8
+
+```powershell
+.venv\Scripts\python.exe lab8.py
+.venv\Scripts\python.exe lab8.py california_housing_projekt2.csv
+```
+
+GUI ma zakładki Podgląd, Profil i problemy, Operacje i historia oraz Wykres.
+Wybierz CSV, separator i kodowanie, a następnie Wczytaj. Listy kolumn
+odświeżają się po zmianie danych i rodzaju wykresu. Błędny plik pokazuje
+komunikat i zachowuje poprzednią poprawną sesję. Dane surowe są chronione;
+reset odtwarza zbiór bez restartu. Tkinter wymaga instalacji Python z Tcl/Tk
+i pulpitu graficznego. Nie instaluje się go przez pip.
+
+Na referencyjnym CSV użyj jawnej operacji konwersji dla tekstowych liczb,
+np. MedInc i MedHouseVal, zanim wybierzesz je do wykresu. Aplikacja nie
+zgaduje, które błędne tokeny wolno zamienić na braki. Osadzenie wykresu
+jest już dostępne; eksport z GUI pozostaje na lab 9.
+
+Dokładny scenariusz pokazu i wyniki testów: [WERYFIKACJA_LAB8.md](WERYFIKACJA_LAB8.md).
+
+## Uruchomienie CLI — lab 6 i 7
 
 Najpierw przygotuj oczyszczone dane i raport zmian:
 
@@ -46,7 +67,8 @@ Następnie utwórz wykresy dla danych przed i po czyszczeniu:
 .venv\Scripts\python.exe lab7.py dane_przecinek.csv cleaned.csv
 ```
 
-Powstaje pięć porównań, każde w PNG i SVG, oraz `raport_lab7.md`:
+Powstaje pięć porównań, każde w PNG i SVG, oraz `raport_lab7.md`.
+Repozytorium przechowuje PNG; powielone SVG można odtworzyć tym poleceniem:
 
 | Pliki `*_przed_po` | Zawartość |
 | --- | --- |
@@ -98,7 +120,7 @@ save_figure(figure, "wiek.png")
 `build_figure()` obsługuje `histogram`, `scatter`, `box`, `bar` i `correlation`.
 `comparison_figure(before, after, kind, x, y=None, ...)` buduje porównanie
 przed/po. Obie funkcje zwracają `matplotlib.figure.Figure`, nie zmieniają
-danych i działają bez GUI. Ten sam obiekt będzie można osadzić w Tkinter.
+danych i działają bez GUI. Ten sam obiekt jest osadzany w Tkinter w lab8.py.
 
 ## Obsługiwane funkcje i reguły
 
@@ -184,21 +206,25 @@ i zachowuje wcześniejsze wyniki. Walidacja całego zestawu poprzedza zapis.
 | `lab6.py` | CLI czyszczenia oraz raporty przed/po |
 | `visualizations.py` | Walidacja, funkcje zwracające `Figure`, Pearson, eksport |
 | `lab7.py` | CLI porównań przed/po i generowanie wniosków |
-| `test_lab6.py`, `test_lab7.py` | Testy automatyczne |
+| `lab8.py`, `session_controller.py` | GUI Tkinter/ttk oraz kontroler stanu bez GUI |
+| `test_lab6.py`, `test_lab7.py`, `test_lab8.py` | 62 testy automatyczne, w tym rzeczywiste kontrolki Tk |
 | `dane_*.csv` | Trzy wejścia testowe |
 | `cleaned.csv`, `raport_lab6.*` | Wynik i raport czyszczenia |
-| `*_przed_po.png`, `*_przed_po.svg`, `raport_lab7.md` | Wykresy i interpretacja |
+| `*_przed_po.png`, `raport_lab7.md` | Wykresy i interpretacja; SVG odtwarzane przez CLI |
+| `WERYFIKACJA_LAB8.md` | Wyniki weryfikacji i scenariusz kamienia milowego |
 | `RAPORT_TESTOW.md` | Przebieg i wyniki weryfikacji |
 | `PLAN_PROJEKTU_2.md`, `CHANGELOG.md` | Plan etapów i dziennik rzeczywistych zmian |
 
 ## Znane ograniczenia i oddanie
 
-Obecna wersja działa z terminala; GUI i osadzenie wykresu należą do lab 8–9.
+Obecna wersja ma GUI i CLI. Eksport przez dialogi GUI pozostaje na lab 9.
 Dane są wczytywane do pamięci. CSV wymaga nagłówka z unikalnymi,
 niepustymi nazwami i stałej liczby pól. Folder wynikowy musi istnieć.
 Wejścia są chronione przed nadpisaniem. Przy awarii dysku lub błędzie
 uprawnień eksport kilku plików może pozostać częściowy; należy ponowić
-zapis do dostępnego katalogu. Testy GUI będą wykonane po jego dodaniu.
+zapis do dostępnego katalogu. Testy GUI lab 8 przeszły na Windows; szczegóły w WERYFIKACJA_LAB8.md.
+Podgląd GUI obejmuje pierwsze 100 rekordów, obliczenia pełny zbiór.
+Bardzo duże pliki mogą chwilowo blokować główny wątek okna.
 
 Końcowy projekt oddaje się przez platformę jako `Glogowski_Szymon_P2.zip`
 na koniec lab 9, w terminie wskazanym w kursie. ZIP powinien zawierać
@@ -221,7 +247,7 @@ zwracającej `Figure` pochodzi z instrukcji projektu.
 - Pillow — ponowne otwieranie PNG w testach; licencja HPND, zależność Matplotlib.
 
 **Pomoc AI: OpenAI Codex / ChatGPT** — przygotowanie implementacji lab 6
-oraz lab 7, syntetycznych danych, testów i dokumentacji; analiza wymagań,
+oraz lab 7 i lab 8, syntetycznych danych, testów i dokumentacji; analiza wymagań,
 uruchomienie kodu i weryfikacja wyników. Zakres kolejnych zmian jest
 zapisywany w dzienniku zmian. Historia rozmów nie jest częścią projektu.
 
@@ -247,4 +273,4 @@ raporty i pięć porównań PNG/SVG. Wyniki można odtworzyć powyższym polecen
 Sprawdzenie: 20 840→20 640 rekordów, 1080→0 pierwotnych braków,
 Pearson MedInc/MedHouseVal 0,564612→0,563704. Korelacja nie dowodzi
 przyczynowości. Szczegóły: [WERYFIKACJA_LAB7.md](WERYFIKACJA_LAB7.md).
-Lab 8 i lab 9 pozostają do wykonania.
+Lab 8 jest ukończony; lab 9 pozostaje do wykonania.

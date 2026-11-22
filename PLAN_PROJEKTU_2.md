@@ -46,17 +46,17 @@ wykresów, czytelne opisy, walidacja typów i krótki opis wniosków.
 
 ## Lab 8 — Tkinter/ttk i sesja (24.11.2026)
 
-**Status: do wykonania.**
+**Status: ukończony 22.11.2026.**
 
-- [ ] Utworzyć GUI Tkinter/ttk korzystające z istniejącego `DataSession`; logikę sesji zachować poza GUI.
-- [ ] Dodać wybór CSV, separatora i kodowania; błędny plik ma pokazywać komunikat bez zamykania aplikacji.
-- [ ] Wyświetlać podgląd, profil danych, problemy i listę operacji.
-- [ ] Dodać wybór kolumn, strategii braków, zakresów, akcji IQR oraz reset danych surowych.
-- [ ] Udostępnić cztery rodzaje wykresów z listami poprawnych kolumn dopasowanymi do typu wykresu.
-- [ ] Po zmianie zbioru odświeżać listy i stan kontrolek; unikać ukrytych zmiennych globalnych.
-- [ ] Sprawdzić scenariusz pustego pliku, złego typu, braku wyboru i złych parametrów reguły.
-- [ ] Udokumentować rzeczywiste testy GUI, instrukcję uruchomienia i ograniczenia środowiska.
-- [ ] Zaktualizować README, CHANGELOG, raport testów i status etapu.
+- [x] Utworzyć GUI Tkinter/ttk korzystające z istniejącego `DataSession`; logikę sesji zachować poza GUI.
+- [x] Dodać wybór CSV, separatora i kodowania; błędny plik ma pokazywać komunikat bez zamykania aplikacji.
+- [x] Wyświetlać podgląd, profil danych, problemy i listę operacji.
+- [x] Dodać wybór kolumn, strategii braków, zakresów, akcji IQR oraz reset danych surowych.
+- [x] Udostępnić cztery rodzaje wykresów z listami poprawnych kolumn dopasowanymi do typu wykresu.
+- [x] Po zmianie zbioru odświeżać listy i stan kontrolek; unikać ukrytych zmiennych globalnych.
+- [x] Sprawdzić scenariusz pustego pliku, złego typu, braku wyboru i złych parametrów reguły.
+- [x] Udokumentować rzeczywiste testy GUI, instrukcję uruchomienia i ograniczenia środowiska.
+- [x] Zaktualizować README, CHANGELOG, raport testów i status etapu.
 
 **Odbiór:** GUI wczytuje CSV, pokazuje profil i pozwala wybierać poprawne
 kolumny; błędny plik nie zamyka programu.

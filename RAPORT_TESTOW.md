@@ -77,3 +77,11 @@ rzeczywiste zależności, funkcje, ograniczenia i deklarację pomocy AI.
 - Testy GUI i osadzenia wykresu należą do lab 8–9 i nie były jeszcze wykonywane.
 - Kontrola otwarcia plików obejmuje PNG i SVG. Eksport PDF jest dostępny
   jako opcja; nie jest częścią tej weryfikacji.
+
+
+## 22.11.2026 — lab 8
+
+Pełna seria `python -m unittest -v`: **62 testy OK**, 36,123 s, bez pominięć.
+Dodano 14 testów kontrolera i rzeczywistych kontrolek Tkinter.
+Zakres, scenariusze, ograniczenia i sprawdzenie wizualne:
+[WERYFIKACJA_LAB8.md](WERYFIKACJA_LAB8.md).

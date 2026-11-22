@@ -1,5 +1,16 @@
 # Dziennik zmian
 
+## 2026-11-22 — laboratorium 8
+
+- GUI Tkinter/ttk: wybór CSV, separatora, kodowania, podgląd i pełny profil.
+- Kontroler stanu, dynamiczne listy kolumn i kontrolowane błędy zachowujące sesję.
+- Jawne operacje, historia, reset i dodatkowy podgląd wykresu w oknie.
+- 14 nowych testów; pełna seria: 62 testy OK na Windows, bez pominięć.
+- Instrukcja pokazu WERYFIKACJA_LAB8.md i lokalny pakiet ZIP.
+- Usunięcie z GitHub pięciu powielonych SVG; PNG i wszystkie własne dane zachowane.
+- Pomoc AI: OpenAI Codex / ChatGPT — implementacja, testy, przegląd GUI i dokumentacja.
+- Eksport przez GUI i końcowy odbiór lab 9 pozostają do wykonania.
+
 ## 2026-11-18 — dane referencyjne i sprawdzenie lab 7
 
 - Dodanie oryginalnego california_housing_projekt2.csv.
