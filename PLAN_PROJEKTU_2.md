@@ -4,8 +4,8 @@ Autor: **Szymon Głogowski**.
 
 Źródła: `projekt-2-dane.pdf` z 5.10.2026 oraz
 `warunki-programowanie-v.pdf` z 6.10.2026.
-Nie kopiować PDF-ów do repozytorium. Pliki kodu, testów, danych i wyników
-zapisywać w katalogu głównym repozytorium, bez dodatkowych podfolderów.
+PDF-y instrukcji pozostają poza repozytorium. Projekt zachowuje płaską
+strukturę istniejących modułów; materiały robocze są pomijane przy pakowaniu.
 
 Repozytorium: https://github.com/DEMONLIVE13/PV-Studio-jako-ci-i-wizualizacji-danych
 
@@ -63,19 +63,19 @@ kolumny; błędny plik nie zamyka programu.
 
 ## Lab 9 — integracja, eksport i pakiet końcowy (1.12.2026)
 
-**Status: do wykonania.**
+**Status: implementacja ukończona 26.11.2026; pakiet przygotowany do oddania.**
 
-- [ ] Osadzić `Figure` przez `FigureCanvasTkAgg`; przy nowym wykresie poprawnie usuwać poprzedni canvas.
-- [ ] Dokończyć pełny przepływ: wczytanie → diagnoza → wybrane czyszczenie → wykres → eksport.
-- [ ] Dodać wybór ścieżki zapisu oczyszczonego CSV i wykresu w PNG oraz co najmniej PDF albo SVG.
-- [ ] Obsłużyć błędy zapisu i anulowanie okien; komunikaty mają wskazywać rozwiązanie problemu.
-- [ ] Przejść minimalną macierz: oba separatory, braki liczbowe/tekstowe, duplikaty, zakresy, kolumna stała/nienumeryczna, eksport.
-- [ ] Przetestować ponowny odczyt CSV oraz otwarcie PNG i PDF/SVG; udokumentować test GUI.
-- [ ] Zachować w katalogu głównym `cleaned.csv`, przykładowy raport i minimum dwa wyeksportowane wykresy.
-- [ ] Uzupełnić README: instalacja, uruchomienie, funkcje, ograniczenia, autor, źródła, biblioteki i faktyczny zakres AI.
-- [ ] Uzupełnić raport testów i prawdziwą historię pracy; sprawdzić uruchomienie według README.
-- [ ] Przygotować instrukcję pakowania `Glogowski_Szymon_P2.zip` bez środowiska wirtualnego, sekretów i zbędnych artefaktów.
-- [ ] Zaktualizować status etapu i podsumować wynik wraz z linkiem do zmian w GitHub.
+- [x] Osadzić `Figure` przez `FigureCanvasTkAgg`; przy nowym wykresie poprawnie usuwać poprzedni canvas.
+- [x] Dokończyć pełny przepływ: wczytanie → diagnoza → wybrane czyszczenie → wykres → eksport.
+- [x] Dodać wybór ścieżki zapisu oczyszczonego CSV i wykresu w PNG oraz co najmniej PDF albo SVG.
+- [x] Obsłużyć błędy zapisu i anulowanie okien; komunikaty mają wskazywać rozwiązanie problemu.
+- [x] Przejść minimalną macierz: oba separatory, braki liczbowe/tekstowe, duplikaty, zakresy, kolumna stała/nienumeryczna, eksport.
+- [x] Przetestować ponowny odczyt CSV oraz otwarcie PNG i PDF/SVG; udokumentować test GUI.
+- [x] Zachować w katalogu głównym `cleaned.csv`, przykładowy raport i minimum dwa wyeksportowane wykresy.
+- [x] Uzupełnić README: instalacja, uruchomienie, funkcje, ograniczenia, autor, źródła, biblioteki i faktyczny zakres AI.
+- [x] Uzupełnić raport testów i prawdziwą historię pracy; sprawdzić uruchomienie według README.
+- [x] Przygotować instrukcję pakowania `Glogowski_Szymon_P2.zip` bez środowiska wirtualnego, sekretów i zbędnych artefaktów.
+- [x] Zaktualizować status etapu i podsumować wynik wraz z linkiem do zmian w GitHub.
 
 **Odbiór:** pełna aplikacja, powtarzalne wyniki, eksporty, dokumentacja,
 testy i materiały do krótkiej obrony. Repozytorium nie zastępuje oddania

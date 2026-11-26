@@ -1,3 +1,24 @@
+# Weryfikacja końcowa — 26.11.2026
+
+Pełna seria: `.venv\Scripts\python.exe -m unittest discover -v`.
+**67 testów OK, zero pominięć**, 60,129 s, Windows / Python 3.12.10.
+Lab 6: 31 testów; lab 7: 17; lab 8: 14; lab 9: 5.
+Szczegóły aktualnego odbioru: [WERYFIKACJA_LAB9.md](WERYFIKACJA_LAB9.md).
+
+Nowe testy: pełny przepływ GUI z odczytem CSV i raportu; trzy formaty
+wykresów; wymiana canvasu; anulowanie i kontrolowany błąd; ochrona wejścia,
+atomowy błąd zapisu i nieobsługiwany format; wejście ze średnikiem.
+Dialogi są podstawiane, kontrolki i przetwarzanie działają rzeczywiście.
+
+Pierwsza próba systemowym Pythonem nie przeszła z powodu brakujących
+Matplotlib, Seaborn i Pillow. Poprawna seria używa projektowego `.venv`
+z kompletem zależności. Ostrzeżenie Seaborn o przyszłej zmianie parametru
+`vert` w Matplotlib nie wpływa na wynik testów.
+
+Poniżej zachowano historyczne raporty wcześniejszych etapów.
+
+---
+
 # Raport testów — lab 6 i lab 7
 
 Data weryfikacji: **17.11.2026**.

@@ -1,5 +1,17 @@
 # Dziennik zmian
 
+## 2026-11-26 — laboratorium 9
+
+- Końcowy punkt startowy lab9.py, eksport CSV, raportu JSON i PNG/PDF/SVG.
+- Zapis tymczasowy i atomowa podmiana, ochrona wejścia, błędy i anulowanie.
+- Pięć nowych testów integracyjnych rzeczywistych kontrolek Tkinter.
+- Pełna seria: 67 testów OK, bez pominięć, Windows / Python 3.12.10.
+- Odtwarzalne demo, eksporty, manifest pakietu ZIP i kontrola kompletności.
+- Przepisany README: szybki start, instrukcja przepływu, przykłady i ograniczenia.
+- Pomoc AI: OpenAI Codex / ChatGPT — implementacja, testy, dokumentacja i porządkowanie GitHub.
+- Oddanie na platformę i samodzielna obrona pozostają zadaniami autora.
+
+
 ## 2026-11-22 — laboratorium 8
 
 - GUI Tkinter/ttk: wybór CSV, separatora, kodowania, podgląd i pełny profil.

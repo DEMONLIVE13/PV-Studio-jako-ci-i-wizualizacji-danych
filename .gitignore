@@ -14,3 +14,7 @@ wyniki_california/
 
 # Powielone eksporty są odtwarzane przez lab7.py.
 /*_przed_po.svg
+
+# Lokalne materiały robocze i dokumenty poza pakietem projektu.
+/tmp/
+/output/
