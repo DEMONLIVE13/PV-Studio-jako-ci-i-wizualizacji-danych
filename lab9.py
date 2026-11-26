@@ -19,7 +19,8 @@ class StudioApp(BaseStudioApp):
     def _layout(self):
         super()._layout()
         panel = ttk.LabelFrame(self, text="5. Eksport aktualnej sesji", padding=8)
-        panel.pack(fill="x", pady=(6, 0))
+        # Rezerwuj miejsce przed rozciągliwym notebookiem, także w małym oknie.
+        panel.pack(side="bottom", fill="x", pady=(6, 0), before=self.notebook)
         ttk.Label(panel, text="Separator CSV:").pack(side="left")
         self.output_separator = tk.StringVar(value=",")
         self.combo(panel, self.output_separator, [",", ";"], width=4).pack(side="left", padx=8)

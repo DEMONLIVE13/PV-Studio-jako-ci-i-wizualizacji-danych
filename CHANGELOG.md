@@ -1,5 +1,14 @@
 # Dziennik zmian
 
+## 2026-11-26 — poprawka po przeglądzie GUI
+
+- Rezerwacja miejsca dla eksportu i statusu przed rozciągliwym notebookiem.
+- Test widoczności przy 960 × 680; pełna seria 68 testów OK.
+- Przegląd zakładek, histogramu i dialogu eksportu; anulowanie działa.
+- Ponowne uruchomienie demonstracji pełnego zbioru i aktualizacja pakietu.
+- Pomoc AI: OpenAI Codex / ChatGPT — poprawka, test i przegląd.
+
+
 ## 2026-11-26 — laboratorium 9
 
 - Końcowy punkt startowy lab9.py, eksport CSV, raportu JSON i PNG/PDF/SVG.

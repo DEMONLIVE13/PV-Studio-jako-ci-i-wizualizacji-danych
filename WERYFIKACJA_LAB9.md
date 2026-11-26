@@ -5,8 +5,8 @@ Data: 26.11.2026. Środowisko: Windows, Python 3.12.10, zależności z README.
 ## Wynik testów
 
 Polecenie: `.venv\Scripts\python.exe -m unittest discover -v`.
-Wynik: **67 testów OK, bez pominięć**, 60,129 s.
-Lab 6: 31; lab 7: 17; lab 8: 14; lab 9: 5 nowych testów.
+Wynik: **68 testów OK, bez pominięć**, 23,859 s.
+Lab 6: 31; lab 7: 17; lab 8: 14; lab 9: 6 testów.
 Testy GUI tworzą rzeczywiste okna i kontrolki Tkinter. Dialogi wyboru plików
 oraz komunikaty błędów mają podstawiane odpowiedzi. Nie jest to ręczne
 przeklikanie wszystkich systemowych okien dialogowych.
@@ -50,9 +50,19 @@ pozostaje oznaczony, jak dobierane są kolumny i jak działa reset.
 Przykładowa drobna zmiana: zmień współczynnik IQR i porównaj liczbę flag.
 Oceny i zaliczenia obrony ten raport nie przyznaje.
 
-## Kontrola dodatkowa
+## Kontrola dodatkowa po poprawce układu
 
-Przykładowy PDF otwarto parserem pypdf i wyrenderowano przez Poppler.
-Przegląd natywnego okna przez Computer Use został przerwany przez
-użytkownika klawiszem Escape; nie deklarujemy ukończonego ręcznego
-przeglądu GUI. Automatyczne testy rzeczywistych kontrolek przeszły.
+Pełna seria 26.11.2026: 68 testów OK, bez pominięć, 23,859 s.
+Dodano test widoczności przycisków eksportu i statusu przy 960 × 680.
+Poprawiono kolejność układania paneli: notebook nie ucina już eksportu ani statusu.
+
+Przegląd natywnego GUI przez Computer Use: obejrzano podgląd, profil,
+operacje i historię oraz histogram w oknie. Po poprawce panel eksportu
+oraz komunikat stanu są w całości widoczne. Otworzono systemowy dialog
+zapisu wykresu i sprawdzono anulowanie. Zapisy i ponowny odczyt wszystkich
+formatów obejmują testy integracyjne; nie deklarujemy ręcznego przejścia
+każdej kombinacji parametrów i dialogów.
+
+Ponownie uruchomiono demo_california.py na zbiorze referencyjnym:
+20 840 → 20 640 rekordów, 1080 → 0 braków; pięć porównań PNG/SVG.
+Przykładowy PDF wcześniej otwarto pypdf i wyrenderowano przez Poppler.

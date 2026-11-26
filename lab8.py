@@ -94,7 +94,8 @@ class StudioApp(ttk.Frame):
         self.profile_text.pack(fill="both", expand=True)
         self._operations_layout()
         self._plot_layout()
-        ttk.Label(self, textvariable=self.status, wraplength=1100).pack(fill="x", pady=(8, 0))
+        self.status_label = ttk.Label(self, textvariable=self.status, wraplength=1100)
+        self.status_label.pack(side="bottom", fill="x", pady=(8, 0), before=self.notebook)
 
     @staticmethod
     def _table(parent):

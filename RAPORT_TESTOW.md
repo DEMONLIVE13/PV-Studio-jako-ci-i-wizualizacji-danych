@@ -1,3 +1,11 @@
+## Ponowna kontrola 26.11.2026 — po przeglądzie GUI
+
+68 testów OK, bez pominięć, 23,859 s. Poprawiono ucinanie panelu eksportu
+oraz paska stanu. Nowy test sprawdza widoczność przy minimalnym rozmiarze
+960 × 680. Przegląd okna potwierdził czytelność zakładek i histogramu;
+sprawdzono dialog eksportu i anulowanie. Demo pełnego zbioru również OK.
+Szczegóły: WERYFIKACJA_LAB9.md. Poniżej historyczne wyniki poprzednich uruchomień.
+
 # Weryfikacja końcowa — 26.11.2026
 
 Pełna seria: `.venv\Scripts\python.exe -m unittest discover -v`.

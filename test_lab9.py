@@ -86,6 +86,17 @@ class ExportFlowTests(unittest.TestCase):
         self.assertIsNone(self.app.canvas)
         self.assertEqual(str(self.app.figure_button["state"]), "disabled")
 
+    def test_export_buttons_fit_minimum_window(self):
+        self.root.deiconify()
+        self.root.geometry("960x680")
+        self.root.update()
+        for button in (self.app.csv_button, self.app.report_button, self.app.figure_button,
+                       self.app.status_label):
+            self.assertTrue(button.winfo_viewable())
+            self.assertGreaterEqual(button.winfo_height(), button.winfo_reqheight())
+            self.assertLessEqual(button.winfo_rooty() + button.winfo_height(),
+                                 self.root.winfo_rooty() + self.root.winfo_height())
+
     def test_cancel_and_save_error_keep_session_and_plot(self):
         self.load()
         self.app.draw_plot()
