@@ -1,12 +1,14 @@
 # Weryfikacja lab 9
 
-Data: 26.11.2026. Środowisko: Windows, Python 3.12.10, zależności z README.
+Data: 29.11.2026. Środowisko: Windows, Python 3.12.10, zależności z README.
 
 ## Wynik testów
 
-Polecenie: `.venv\Scripts\python.exe -m unittest discover -v`.
-Wynik: **68 testów OK, bez pominięć**, 23,859 s.
-Lab 6: 31; lab 7: 17; lab 8: 14; lab 9: 6 testów.
+Polecenie: `python -m unittest discover -v` (lokalne biblioteki w `.audit-deps/`).
+Wynik: **69 testów OK, bez pominięć**, 48,509 s.
+Lab 6: 31; lab 7: 17; lab 8: 14; lab 9: 7 testów.
+Najnowszy przegląd dodał poziome przewijanie profilu i poprawił układ operacji
+przy minimalnym rozmiarze okna. Test obejmuje również widoczność tych kontrolek.
 Testy GUI tworzą rzeczywiste okna i kontrolki Tkinter. Dialogi wyboru plików
 oraz komunikaty błędów mają podstawiane odpowiedzi. Nie jest to ręczne
 przeklikanie wszystkich systemowych okien dialogowych.

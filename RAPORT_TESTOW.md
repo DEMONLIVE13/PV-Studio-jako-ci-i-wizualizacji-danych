@@ -1,3 +1,35 @@
+# Raport testów
+
+## Aktualny przegląd — 29.11.2026
+
+**69 testów OK, bez pominięć, 48,509 s**, Windows / Python 3.12.10.
+Uruchomiono `python -m unittest discover -v` z bibliotekami zadeklarowanymi
+w `requirements.txt`, zainstalowanymi do lokalnego katalogu `.audit-deps/`.
+Katalog zależności i logi robocze nie wchodzą do pakietu ZIP.
+
+Sprawdzono wymagania obu dostarczonych instrukcji PDF, pliki repozytorium
+GitHub oraz archiwum z pulpitu (43 pliki, poprawne CRC). Kod źródłowy lokalnej
+wersji przed poprawkami odpowiadał wersji GitHub; różnica `cleaned.csv`
+dotyczyła zakończeń wierszy, a `.gitignore` zawierał lokalne wykluczenia.
+
+Poprawki: poziome przewijanie szerokiego profilu, elastyczne szerokości
+list operacji i osobny wiersz przycisków. Dodano test widoczności wszystkich
+kontrolek panelu operacji przy minimalnym rozmiarze okna 960 × 680.
+Oględziny działającego okna potwierdziły czytelność panelu i eksportu;
+przejrzano też histogram i korelację przed/po. Dokumentacja opisuje funkcje,
+reguły, źródła i zakres pomocy AI. W kodzie nie znaleziono brakującej
+funkcji obowiązkowej. Ocena procesu pracy i obrona należą do prowadzącej.
+
+Testy obejmują odczyt obu separatorów, profil, błędne dane, strategie
+czyszczenia, reset, pięć wizualizacji, obsługę GUI, anulowanie, błąd zapisu
+i ponowny odczyt eksportów. Ostrzeżenie Seaborn o przyszłym wycofaniu
+parametru `vert` nie wpływa na działanie ani wyniki.
+
+Demonstracja `demo_california.py` również zakończyła się poprawnie:
+20 840 → 20 640 rekordów, 1080 → 0 brakujących komórek; wygenerowano
+raporty i pięć porównań przed/po w PNG/SVG. Nowy pakiet do oddania
+zawiera 43 pliki; kontrola CRC i zgodności każdego pliku z folderem przeszła.
+
 ## Ponowna kontrola 26.11.2026 — po przeglądzie GUI
 
 68 testów OK, bez pominięć, 23,859 s. Poprawiono ucinanie panelu eksportu

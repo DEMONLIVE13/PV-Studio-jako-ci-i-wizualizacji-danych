@@ -18,3 +18,4 @@ wyniki_california/
 # Lokalne materiały robocze i dokumenty poza pakietem projektu.
 /tmp/
 /output/
+/.audit-deps/

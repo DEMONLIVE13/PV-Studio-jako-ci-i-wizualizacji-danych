@@ -9,8 +9,8 @@ Wczytaj CSV, sprawdź problemy, wybierz reguły czyszczenia i wyeksportuj wynik.
 Każda operacja zostawia ślad: parametry, czas, liczbę rekordów i zmienionych
 komórek. Dane surowe pozostają dostępne do resetu.
 
-**Stan:** implementacja lab 6–9 ukończona. **68 testów zaliczonych** na
-Windows / Python 3.12.10, 26.11.2026. Oddanie na platformie i obrona
+**Stan:** implementacja lab 6–9 ukończona. **69 testów zaliczonych** na
+Windows / Python 3.12.10, 29.11.2026. Oddanie na platformie i obrona
 pozostają po stronie autora.
 
 ![Rozkład przed i po czyszczeniu](histogram_przed_po.png)
@@ -104,10 +104,14 @@ przy uruchomieniu. Wyniki zbioru referencyjnego trafiają do `wyniki_california/
 .venv\Scripts\python.exe -m unittest discover -v
 ```
 
-68 testów obejmuje logikę, CLI, rzeczywiste kontrolki Tkinter i eksport:
+69 testów obejmuje logikę, CLI, rzeczywiste kontrolki Tkinter i eksport:
 oba separatory, braki, duplikaty, zakresy, IQR, błędne typy, stałe kolumny,
 reset, wymianę canvasu, anulowanie i błędy zapisu oraz odczyt wyników.
 Dialogi w testach GUI mają podstawiane odpowiedzi.
+
+Profil danych można przewijać także poziomo. Panel operacji dopasowuje
+szerokość list do okna, a przyciski znajdują się pod parametrami;
+widoczność kontrolek przy 960 × 680 jest sprawdzana automatycznie.
 
 - [Weryfikacja lab 9 i macierz wymagań](WERYFIKACJA_LAB9.md)
 - [Raport testów](RAPORT_TESTOW.md)

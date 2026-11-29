@@ -1,5 +1,13 @@
 # Dziennik zmian
 
+## 2026-11-29 — przegląd końcowy
+
+- Dodano poziome przewijanie profilu danych.
+- Dopasowano szerokości list operacji do okna; przyciski przeniesiono pod parametry.
+- Dodano test widoczności kontrolek operacji przy 960 × 680.
+- Zweryfikowano wymagania PDF, zgodność źródeł z GitHub i integralność archiwum.
+- Pełna seria: 69 testów OK bez pominięć; zaktualizowano README i raport testów.
+
 ## 2026-11-26 — poprawka po przeglądzie GUI
 
 - Rezerwacja miejsca dla eksportu i statusu przed rozciągliwym notebookiem.

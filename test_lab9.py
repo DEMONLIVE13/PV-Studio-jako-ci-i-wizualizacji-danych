@@ -97,6 +97,19 @@ class ExportFlowTests(unittest.TestCase):
             self.assertLessEqual(button.winfo_rooty() + button.winfo_height(),
                                  self.root.winfo_rooty() + self.root.winfo_height())
 
+    def test_operation_controls_fit_minimum_window(self):
+        self.root.deiconify()
+        self.root.geometry("960x680")
+        self.app.notebook.select(self.app.clean_tab)
+        self.root.update()
+        for widget in (self.app.operation_box, self.app.column_box, self.app.action_box,
+                       *self.app.range_entries, self.app.apply_button, self.app.reset_button):
+            with self.subTest(widget=str(widget)):
+                self.assertTrue(widget.winfo_viewable())
+                self.assertGreaterEqual(widget.winfo_rootx(), self.app.clean_tab.winfo_rootx())
+                self.assertLessEqual(widget.winfo_rootx() + widget.winfo_width(),
+                                    self.app.clean_tab.winfo_rootx() + self.app.clean_tab.winfo_width())
+
     def test_cancel_and_save_error_keep_session_and_plot(self):
         self.load()
         self.app.draw_plot()
