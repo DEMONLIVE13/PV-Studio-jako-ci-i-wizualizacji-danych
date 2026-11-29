@@ -170,6 +170,4 @@ Biblioteki: [pandas](https://pandas.pydata.org/docs/) i
 **OpenAI Codex / ChatGPT:** pomoc w implementacji lab 6–9, danych
 syntetycznych, testów i dokumentacji, analizie wymagań, uruchamianiu
 i weryfikacji. Dla lab 9: eksport, testy integracyjne, demonstracja,
-pakowanie i uporządkowanie README oraz GitHub. Autor powinien samodzielnie
-uruchomić projekt, zrozumieć kod i przygotować się do jego wyjaśnienia
-oraz drobnej modyfikacji podczas obrony.
+pakowanie i uporządkowanie README oraz GitHub.
